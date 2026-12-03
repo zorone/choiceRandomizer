@@ -1,3 +1,5 @@
+import time, random
+
 controlArr = ((1,-1,1,-1),(1,-1,-1,1),(-1,1,-1,1),(-1,1,1,-1))
 seed = int(time.time_ns())
 random.seed(seed)
